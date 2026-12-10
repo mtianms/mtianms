@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Tian.
 
-<!--
-**mtianms/mtianms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for video editing and everyday automation.
 
-Here are some ideas to get you started:
+[Explore my portfolio ↗](https://www.mtianms.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Featured project
+
+### [SubtitlePilot](https://github.com/mtianms/SubtitlePilot)
+
+Turn Premiere Pro sequence audio into captions with Whisper running on your computer. Transcribe a full sequence or a selected range, then add captions to your timeline or export an SRT file. Works offline after the model download.
+
+## More on GitHub
+
+- **[agent-cleaner](https://github.com/mtianms/agent-cleaner)** — A Windows terminal tool for reviewing installed AI coding tools and removing the ones you select, along with their local data.
